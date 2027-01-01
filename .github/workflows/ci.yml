@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test (${{ matrix.os }}, Python ${{ matrix.python-version }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.10", "3.12", "3.13"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Verify syntax and bytecode compilation
+        run: python -m py_compile network_nids_nips.py test_network_nids_nips.py simulate_network_attack.py
+
+      - name: Run unit, TCP ISN anti-spoofing, and PCAP codec tests
+        run: python -m unittest discover -s . -p "test_*.py" -v
+
+      - name: Run PCAP generation and replay simulation smoke check
+        run: python simulate_network_attack.py
