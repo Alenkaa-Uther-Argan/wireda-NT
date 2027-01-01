@@ -1,5 +1,10 @@
 # Network Packet & TCP Flow Brute-Force NIDS & NIPS (`network_nids_nips.py`)
 
+[![CI](https://github.com/Alenkaa-Uther-Argan/network-bruteforce-nids-nips/actions/workflows/ci.yml/badge.svg)](https://github.com/Alenkaa-Uther-Argan/network-bruteforce-nids-nips/actions/workflows/ci.yml)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
+![Dependencies: Zero](https://img.shields.io/badge/dependencies-zero%20(stdlib)-brightgreen.svg)
+![Platform: Windows | Linux](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-informational.svg)
+
 Sistem **Network Intrusion Detection System (NIDS)** dan **Network Intrusion Prevention System (NIPS)** mandiri berbasis Python untuk mendeteksi dan memblokir serangan *brute force* langsung dari paket jaringan dan perilaku aliran TCP (*5-tuple TCP Flow*)—baik pada **protokol terenkripsi** (SSH, RDP, SMB, IMAPS, Database) maupun **protokol cleartext** (FTP, Telnet, HTTP).
 
 Berjalan dengan **100% Python Standard Library** menggunakan *Raw Socket* dan codec file `.pcap` standar Wireshark bawaan (serta mendukung opsi `--backend scapy` jika Scapy terpasang).
