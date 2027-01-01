@@ -1,6 +1,6 @@
-# Network Packet & TCP Flow Brute-Force NIDS & NIPS (`network_nids_nips.py`)
+# Wireda NT — Network Packet & TCP Flow Brute-Force NIDS & NIPS (`network_nids_nips.py`)
 
-[![CI](https://github.com/Alenkaa-Uther-Argan/network-bruteforce-nids-nips/actions/workflows/ci.yml/badge.svg)](https://github.com/Alenkaa-Uther-Argan/network-bruteforce-nids-nips/actions/workflows/ci.yml)
+[![CI](https://github.com/Alenkaa-Uther-Argan/wireda-NT/actions/workflows/ci.yml/badge.svg)](https://github.com/Alenkaa-Uther-Argan/wireda-NT/actions/workflows/ci.yml)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Dependencies: Zero](https://img.shields.io/badge/dependencies-zero%20(stdlib)-brightgreen.svg)
 ![Platform: Windows | Linux](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-informational.svg)
